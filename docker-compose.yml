@@ -1,0 +1,7 @@
+services:
+  quantlab:
+    build: .
+    ports:
+      - "8003:8003"
+    env_file:
+      - .env.example
