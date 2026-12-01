@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 240" width="1200" height="240">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#080c12"/>
+      <stop offset="100%" stop-color="#0d1f1c"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#10b981"/>
+      <stop offset="100%" stop-color="#38bdf8"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="240" rx="16" fill="url(#bg)"/>
+  <rect x="24" y="24" width="1152" height="192" rx="12" fill="none" stroke="#253449" stroke-width="1.5"/>
+  <polyline fill="none" stroke="#38bdf8" stroke-width="2" stroke-dasharray="4 4" points="860,165 920,150 980,158 1040,128 1110,115"/>
+  <polyline fill="none" stroke="#10b981" stroke-width="3" points="860,165 910,140 960,145 1015,105 1065,112 1115,72"/>
+  <text x="64" y="96" font-family="Inter, Segoe UI, sans-serif" font-size="44" font-weight="800" fill="#e6eef8">QuantLab</text>
+  <rect x="64" y="112" width="180" height="4" rx="2" fill="url(#accent)"/>
+  <text x="64" y="148" font-family="Inter, Segoe UI, sans-serif" font-size="20" fill="#94a3b8">Event-Driven Quantitative Research &amp; Causal Backtesting Terminal</text>
+  <text x="64" y="182" font-family="JetBrains Mono, monospace" font-size="14" fill="#10b981">Zero Look-Ahead · Walk-Forward · Stat-Arb · ML Regimes · Monte Carlo · Paper Desk</text>
+</svg>
